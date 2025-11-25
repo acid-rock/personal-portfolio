@@ -1,0 +1,141 @@
+body {
+  margin: 0;
+  font-family: Arial, sans-serif;
+}
+
+header {
+  position: sticky;
+  top: 0;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 15px 25px;
+  background: #111;
+  z-index: 1000;
+}
+
+header h1 {
+  color: #fff;
+  margin: 0;
+  font-size: 20px;
+}
+
+nav {
+  display: flex;
+  gap: 20px;
+}
+
+nav a {
+  color: #fff;
+  text-decoration: none;
+  font-size: 14px;
+}
+
+section {
+  min-height: 100vh;
+  padding: 120px 40px 60px;
+}
+
+h2 {
+  font-size: 32px;
+  margin-bottom: 20px;
+}
+
+#home {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+}
+
+#about .about-hero {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 40px;
+}
+
+#about img {
+  width: 350px;
+  height: auto;
+  border-radius: 12px;
+  object-fit: cover;
+}
+
+#about .about-text h3 {
+  font-size: 22px;
+  margin-top: -10px;
+  margin-bottom: 15px;
+  color: #555;
+}
+
+@media (max-width: 800px) {
+  #about .about-hero {
+    flex-direction: column;
+    text-align: center;
+  }
+  #about img {
+    width: 80%;
+  }
+}
+
+#family .family-hero {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  gap: 40px;
+}
+
+#family img {
+  width: 350px;
+  height: auto;
+  border-radius: 12px;
+  object-fit: cover;
+}
+
+#family .family-text h3 {
+  font-size: 22px;
+  margin-top: -10px;
+  margin-bottom: 15px;
+  color: #555;
+}
+
+@media (max-width: 800px) {
+  #family .family-hero {
+    flex-direction: column;
+    text-align: center;
+  }
+  #family img {
+    width: 80%;
+  }
+}
+
+#favorites .favorites-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+  gap: 30px;
+  margin-top: 30px;
+}
+
+#favorites .fav-card {
+  background: #fff;
+  padding: 20px;
+  border-radius: 12px;
+  box-shadow: 0 4px 10px rgba(0,0,0,0.08);
+  display: flex;
+  align-items: center;
+  gap: 20px;
+}
+
+#favorites .fav-info h3 {
+  margin-top: 0;
+  margin-bottom: 5px;
+  font-size: 20px;
+}
+
+#favorites .fav-thumb {
+  width: 80px;
+  height: 80px;
+  border-radius: 10px;
+  object-fit: cover;
+  flex-shrink: 0;
+}
